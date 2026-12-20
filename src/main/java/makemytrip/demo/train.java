@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.RestController;
 public class train {
 
     @GetMapping("/train")
-   public String train() {
-        return " aaaaaaaaa to train Service";
+    public String train() {
+        return "abbbbbbbaffffffaaaaaaa train Service";
     }
 }
