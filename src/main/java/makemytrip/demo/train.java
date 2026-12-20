@@ -8,6 +8,6 @@ public class train {
 
     @GetMapping("/train")
    public String train() {
-        return " train flight hello to train Service";
+        return " aaaaaaaaa to train Service";
     }
 }
